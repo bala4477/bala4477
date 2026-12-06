@@ -66,11 +66,6 @@ I enjoy solving real-world problems through clean code, structured architecture,
 - SQLite database integration.
 - MVVM architecture.
 
-### 🎮 Unity Cricket Game
-- Learning game development with Unity.
-- Physics-based ball movement and collision.
-- Gameplay mechanics and object interactions.
-
 ---
 
 ## 📊 GitHub Statistics
